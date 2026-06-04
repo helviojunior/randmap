@@ -15,6 +15,7 @@ type ScanMap struct {
     Services      []Service      `json:"services"`
     IpFile        string         `json:"ip_file"`
     PortFile      string         `json:"port_file"`
+    Tag           string         `json:"tag"`
 }
 
 type Service struct {

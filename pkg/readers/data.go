@@ -523,6 +523,7 @@ func (r *DataReader) GenerateScanFiles(outputPath string) error {
             newScan := models.ScanMap{
                 IpFile    : filePrefix + "_ips.txt",
                 PortFile  : filePrefix + "_ports.txt",
+                Tag       : r.options.Tag,
             }
             newScan.Hosts = make([]net.IP, len(group.Hosts))
             newScan.Services = make([]models.Service, len(svc))
